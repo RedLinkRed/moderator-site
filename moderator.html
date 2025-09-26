@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Moderator — Forsaken Survivor File</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="home">
+    <h1>MODERATOR</h1>
+    <h2>Forsaken Survivor File</h2>
+    <p><strong>Real Name:</strong> Eli Verdan<br>
+    <strong>Age at Death:</strong> 16<br>
+    <strong>Backstory:</strong> A gifted coder who fell during a drone setup. Spectre intercepted his soul and tricked him into believing he was hired as a Roblox intern. Now trapped in the Forsaken realm, he thinks he's debugging a corrupted server.</p>
+
+    <div class="button-group">
+      <a href="#abilities" class="button">Abilities</a>
+      <a href="#voicelines" class="button">LMS Voicelines</a>
+      <a href="#lore" class="button">Lore Connections</a>
+    </div>
+  </div>
+
+  <div class="container section" id="abilities">
+    <h2>Abilities — Command Line Format + Descriptions</h2>
+
+    <h3>Ability 1: M.A.P-EXECUTE[STUN]</h3>
+    <pre>
+&gt; M.A.P-EXECUTE[STUN]
+&gt; Target: Hacker_Killer
+&gt; RESULT_STUN_DURATION = 5s
+&gt; Else
+&gt; Target: Non_Hacker_Killer
+&gt; RESULT_STUN_DURATION = 3s
+&gt; Output: BAN EXECUTED.
+    </pre>
+    <p><strong>Description:</strong> Moderator opens the M.A.P. interface and executes a system shockwave. Hacker Killers are stunned for 5 seconds, while Non-Hacker Killers are stunned for 3 seconds. The panel flashes “BAN EXECUTED” before dispersing.</p>
+
+    <h3>Ability 2: M.A.P-RUN[SYNC]</h3>
+    <pre>
+&gt; M.A.P-RUN[SYNC]
+&gt; NearbySurvivors.Cooldowns = RESET
+&gt; Killer.Location = HIGHLIGHT[15s]
+&gt; Self.Heal = 20HP
+&gt; Output: SYSTEM SYNC COMPLETE.
+    </pre>
+    <p><strong>Description:</strong> Moderator activates a floating dev console. All nearby survivors have their ability cooldowns reset, the killer’s location is revealed for 15 seconds, and Moderator heals for 20 HP.</p>
+
+    <h3>Ability 3: M.A.P-GODMODE.ACTIVATE[OVERRIDE]</h3>
+    <pre>
+&gt; M.A.P-GODMODE.ACTIVATE[OVERRIDE]
+&gt; InjuredSurvivor.Health = 100%
+&gt; Survivors[InChase || NearKiller].Overheal = 20HP[10s]
+&gt; Self.Heal = 30HP
+&gt; Output: OVERRIDE SUCCESSFUL.
+    </pre>
+    <p><strong>Description:</strong> Moderator triggers a golden override protocol. The most injured survivor is healed to full, nearby survivors in chase or near the killer receive 20 overheal for 10 seconds, and Moderator heals for 30 HP.</p>
+
+    <div class="back"><a href="#home">← Back to File</a></div>
+  </div>
+
+  <div class="container section" id="voicelines">
+    <h2>LMS Voicelines</h2>
+    <p><strong>To C00lkidd:</strong><br>
+    “You cheeky little kid.”<br>
+    “I'll make sure you stay banned this time, kiddo.”</p>
+
+    <p><strong>To 1x1x1x1:</strong><br>
+    “Shedletsky didn't finish you off?”<br>
+    “What's wrong, bud? Not an admin anymore?”</p>
+
+    <p><strong>To John Doe:</strong><br>
+    “You were just a test account.”<br>
+    “You aren't a real hacker deep down.”</p>
+
+    <p><strong>To Noli:</strong><br>
+    “C’mon bud, snap out of it.”<br>
+    “I wished we didn't have to reunite like this.”</p>
+
+    <p><strong>To Guest 666:</strong><br>
+    “Myths are myths.”<br>
+    “You're just like John Doe—a fraud.”</p>
+
+    <p><strong>To Doombringer:</strong><br>
+    “Why, I adored you.”<br>
+    “You used to keep the chaos in order… not be it.”</p>
+
+    <div class="back"><a href="#home">← Back to File</a></div>
+  </div>
+
+  <div class="container section" id="lore">
+    <h2>Lore Connections</h2>
+    <ul>
+      <li><strong>C00lkidd:</strong> Moderator tracked his exploits and wrote takedown scripts.</li>
+      <li><strong>1x1x1x1:</strong> Moderator’s code once triggered a mimic tied to him.</li>
+      <li><strong>John Doe:</strong> Moderator dismissed him as a test account.</li>
+      <li><strong>Noli:</strong> Former ally, now corrupted.</li>
+      <li><strong>Doombringer:</strong> Once admired by Moderator—now a fallen admin.</li>
+      <li><strong>Spectre:</strong> Feeds Moderator fake “dev tasks” to keep him distracted.</li>
+    </ul>
+    <div class="back"><a href="#home">← Back to File</a></div>
+  </div>
+</body>
+</html>
+</html>
